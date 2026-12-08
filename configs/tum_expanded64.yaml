@@ -1,0 +1,54 @@
+seed: 20261123
+data_root: data/tum
+output_root: outputs/tum_expanded64
+candidate_count: 64
+candidate_pool_stride: 5
+min_valid_depth_fraction: 0.25
+max_rgb_depth_dt: 0.025
+max_pose_bracket: 0.1
+depth_scale: 5000.0
+depth_range_m:
+- 0.35
+- 5.0
+pixel_stride: 1
+edge_depth_jump_m: 0.05
+voxel_sizes_m:
+- 0.01
+- 0.02
+- 0.05
+primary_voxel_size_m: 0.02
+N_values:
+- 2
+- 4
+- 8
+- 16
+random_samples: 50000
+enumerate_n4: false
+epsilon_O: 0.02
+epsilon_C: 0.03
+min_matches_per_N: 10
+repeats: 3
+connectivity_thresholds:
+- 0.0
+- 0.01
+- 0.05
+local_search_steps: 1000
+scenes:
+- id: rgbd_dataset_freiburg1_desk
+  source: https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_desk.tgz
+  intrinsics:
+  - 525.0
+  - 525.0
+  - 319.5
+  - 239.5
+  intrinsics_note: TUM recommends ROS default without additional undistortion for
+    pre-registered depth.
+- id: rgbd_dataset_freiburg3_long_office_household
+  source: https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz
+  intrinsics:
+  - 535.4
+  - 539.2
+  - 320.1
+  - 247.6
+  intrinsics_note: Freiburg 3 RGB is already undistorted; use documented calibrated
+    pinhole parameters.

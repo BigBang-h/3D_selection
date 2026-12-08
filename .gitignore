@@ -1,0 +1,39 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Datasets, downloaded archives, extracted frames, and local data manifests
+/data/
+/downloads/
+
+# Generated experiment results, figures, reports, and logs
+/outputs/
+*.log
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local credentials and environment variables
+.secrets/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary and partial downloads
+*.part
+*.assembling
+*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

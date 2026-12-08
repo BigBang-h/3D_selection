@@ -1,0 +1,24 @@
+seed: 20261207
+visit_id: '420673'
+video_id: '42445198'
+data_root: data/scenefun3d
+output_root: outputs/scenefun3d_pilot
+reference_frame_count: 128
+max_candidate_count: 64
+candidate_counts: [32, 64]
+voxel_sizes_m: [0.02, 0.05]
+primary_voxel_size_m: 0.02
+visibility_abs_tolerance_m: 0.02
+visibility_relative_tolerance: 0.01
+visibility_sensitivity:
+  tighter: [0.01, 0.005]
+  looser: [0.04, 0.02]
+N_values: [2, 4, 8, 16]
+random_samples: 20000
+enumerate_n4: true
+epsilon_O: 0.02
+epsilon_C: 0.03
+min_matches_per_N: 1
+repeats: 3
+connectivity_thresholds: [0.0, 0.01, 0.05]
+local_search_steps: 1000
